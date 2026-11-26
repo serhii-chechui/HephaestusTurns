@@ -1,0 +1,24 @@
+{
+  "name": "com.wtfgames.hephaestus.turns",
+  "version": "1.0.0",
+  "displayName": "Hephaestus Turns",
+  "description": "Hephaestus Turns is a part of the Hephaestus framework: an initiative-ordered turn queue with rounds, skipped turns, team victory checks and action points for turn-based combat.",
+  "license": "GPL-3.0-or-later",
+  "unity": "2022.3",
+  "keywords": [
+    "unity",
+    "framework",
+    "turn-based",
+    "initiative",
+    "combat"
+  ],
+  "author": {
+    "name": "WTFGames",
+    "email": "serhii.chechui@gmail.com",
+    "url": "https://github.com/serhii-chechui/HephaestusTurns"
+  },
+  "dependencies": {},
+  "publishConfig": {
+    "registry": "https://upm.wtfgames.com.ua/"
+  }
+}
