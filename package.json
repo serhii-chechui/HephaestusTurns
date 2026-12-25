@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "displayName": "Hephaestus Turns",
   "description": "Hephaestus Turns is a part of the Hephaestus framework: an initiative-ordered turn queue with rounds, skipped turns, team victory checks and action points for turn-based combat.",
-  "license": "GPL-3.0-or-later",
+  "license": "MPL-2.0",
   "unity": "2022.3",
   "keywords": [
     "unity",
